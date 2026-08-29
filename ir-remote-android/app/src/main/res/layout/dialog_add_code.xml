@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Button name (e.g. power, vol_up)" />
+
+    <RadioGroup
+        android:id="@+id/rgProtocol"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+
+        <RadioButton
+            android:id="@+id/rbNec"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NEC (address+command)"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/rbRaw"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Raw pattern"
+            android:layout_marginStart="16dp" />
+    </RadioGroup>
+
+    <LinearLayout
+        android:id="@+id/layoutNec"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="8dp">
+
+        <EditText
+            android:id="@+id/etAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Address (hex, e.g. 04)"
+            android:inputType="textCapCharacters" />
+
+        <EditText
+            android:id="@+id/etCommand"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Command (hex, e.g. 08)"
+            android:inputType="textCapCharacters" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layoutRaw"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="8dp"
+        android:visibility="gone">
+
+        <EditText
+            android:id="@+id/etRawPattern"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Raw pattern, comma-separated us durations (on,off,on,off,...)"
+            android:inputType="text"
+            android:minLines="3" />
+    </LinearLayout>
+
+</LinearLayout>

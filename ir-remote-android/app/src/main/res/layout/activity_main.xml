@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvBannerName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kenechkwu Ozobial Opeolu"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/tvBannerReg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Reg No: 2022514154"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Final Year Project (ND) - Universal IR Remote"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:id="@+id/tvIrStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnTv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TV"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnAc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="AC"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnOther"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Other" />
+
+</LinearLayout>
